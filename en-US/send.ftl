@@ -389,7 +389,8 @@ send-download-button = Download
 send-download-confirm-title = Before you download
 # First paragraph of that dialog.
 send-download-confirm-intro = You’re about to download a file through { -send-brand }.
-# Second paragraph. "Send" is the short product name.
+# Second paragraph.
+# "Send" is the product name; do not translate it.
 send-download-confirm-not-scanned = Files sent with Send are end-to-end encrypted and aren’t scanned for viruses or malware.
 # First advice in the list.
 send-download-confirm-trust = Only download files you trust.
@@ -411,6 +412,7 @@ send-dashboard-manage-files-description = Open or manage your encrypted file sto
 # Button of that card.
 send-dashboard-manage-files-button = Access Your Files
 # Text of the Send card on the add-on management page.
+# "Send" is the product name; do not translate it.
 send-dashboard-addon-description = Encrypted Storage: Manage your files and settings in the Send dashboard.
 # Button that opens the Send dashboard in a tab.
 send-dashboard-addon-button = Open Dashboard
@@ -445,15 +447,582 @@ send-login-required = You need to log into your mozilla account. Make sure you�
 # Button that runs the check again; the texts below refer to it by name.
 send-boot-button-retry = Retry
 # Title when the cookie that keeps the user signed in is blocked.
+# "Send" is the product name; do not translate it.
 send-boot-cookies-blocked-title = { -thunderbird-brand } is blocking cookies for Send
 # How to allow the cookie. The quoted names are settings; use their names in
 # the localized application. The last quote is the Retry button.
+# "Send" is the product name; do not translate it.
 send-boot-cookies-blocked-body = Send stores a cookie to keep you signed in, and your browser is currently refusing it. Open Settings → Privacy & Security → Web Content and turn on “Accept cookies from sites”. If that is already on, also set “Accept third-party cookies” to “From visited”. Then choose “{ send-boot-button-retry }”.
 # Title when browser storage is blocked, so the app cannot load.
+# "Send" is the product name; do not translate it.
 send-boot-storage-blocked-title = { -thunderbird-brand } is blocking storage for Send
 # How to allow storage; same settings and Retry button as above.
+# "Send" is the product name; do not translate it.
 send-boot-storage-blocked-body = Send keeps your sign-in state and encryption keys in browser storage, and your browser is refusing access to it. This happens when all cookies are blocked. Open Settings → Privacy & Security → Web Content and turn on “Accept cookies from sites”, then choose “{ send-boot-button-retry }”.
 # Title when the app failed to load.
+# "Send" is the product name; do not translate it.
 send-boot-app-load-failed-title = Send could not start
 # Text below that title; refers to the Retry button.
 send-boot-app-load-failed-body = The application failed to load. Choose “{ send-boot-button-retry }” to reload the page. If this keeps happening, please let us know.
+
+## Navigation and app shell (#1088 batch 3): header, footer, user menu.
+
+# Header and footer link to the account overview page.
+send-nav-dashboard = Dashboard
+# Header and footer link to the files list.
+send-nav-manage-files = Manage Files
+# Header icon link (screen-reader label) and footer link to the settings page.
+send-nav-settings = Settings
+# Footer link to the sign-in page, shown while signed out.
+send-nav-login = Login
+# Footer link to the service status page.
+send-nav-status = Status
+# Footer link to the support contact form.
+send-nav-support = Need help? Visit Support
+# Footer link to the page where users suggest features.
+send-nav-ideas = Ideas?
+# Screen-reader label of the folder breadcrumb trail.
+send-nav-breadcrumb-label = Breadcrumb navigation
+# Screen-reader label of one breadcrumb entry. { $folderName } is the folder’s name.
+send-nav-breadcrumb-item = Go to { $folderName } folder
+# User menu entry that opens the account website.
+send-menu-account = Account
+# User menu entry that opens the subscription billing portal.
+send-menu-manage-subscription = Manage subscription
+# User menu entry that opens the support contact form.
+send-menu-support = Support
+
+## Sign-in and sign-out pages, compose popup setup prompt.
+
+# Shown after signing out.
+send-logout-title = You’re logged out
+# Shown after signing out in the add-on window. { $count } is the seconds left.
+send-logout-closing =
+    { $count ->
+        [one] This page will close in { $count } second…
+       *[other] This page will close in { $count } seconds…
+    }
+# Shown after signing out on the web. { $count } is the seconds left.
+send-logout-redirecting =
+    { $count ->
+        [one] You will be redirected to the homepage in { $count } second…
+       *[other] You will be redirected to the homepage in { $count } seconds…
+    }
+# Title of the tab that opens after signing in from the add-on.
+send-auth-complete-title = Authentication Complete
+# Text below that title.
+send-auth-complete-body = You can now close this window and return to { -thunderbird-brand }.
+# Shown when a share link was locked after too many wrong passwords.
+send-locked-title = This folder is locked
+# Compose popup while signed out: title.
+send-popup-login-title = Please log in to continue
+# Compose popup while signed out: text below the title.
+send-popup-login-body = A new window has been opened for you to log in.
+# Compose popup when the encryption key is not set up yet: title.
+# "Send" is the product name; do not translate it.
+send-popup-setup-title = Finish setting up Send
+# Text below that title.
+send-popup-setup-body = To continue your upload, please complete your passphrase setup/recovery.
+# Button that opens the key setup window again.
+send-popup-setup-button = Continue Setup
+
+## Welcome page (first sign-in from the add-on).
+
+# Banner at the top of the welcome page.
+send-welcome-signed-in = Sign-in complete.
+# Heading of the welcome page.
+send-welcome-title = Welcome to { -thundermail-brand }!
+# Title of the mail card.
+send-welcome-mail-title = Account added
+# Text of the mail card.
+send-welcome-mail-body = Your { -thundermail-brand } account has been automatically added to { -thunderbird-brand } Desktop.
+# Title of the Send card.
+send-welcome-send-title = Finish setup
+# Text of the Send card.
+send-welcome-send-body = Next, set your encryption password. Then you’re ready to send encrypted files or manage them from your { -thundermail-brand } account menu.
+# Button that opens the encryption key setup.
+send-welcome-send-button = Set encryption password
+
+## Settings page and account overview.
+
+# Heading of the settings page.
+send-settings-title = Settings
+# Shown on the settings page when deleting the Send data failed on the server.
+send-settings-delete-failed = Something went wrong deleting your data. Please try again.
+# Greeting above the user’s name on the account overview; the name follows on its own line.
+send-dashboard-welcome = Welcome,
+# Heading of the storage usage bar.
+# "Send" is the product name; do not translate it.
+send-storage-title = Send Storage
+# Storage used. { $used } and { $limit } are formatted sizes, e.g. “2 GB of 20 GB”.
+send-storage-used = { $used } of { $limit }
+# Heading of the support links card.
+send-support-title = Need Support?
+# Support link.
+send-support-account = Need help with your account? →
+# Support link.
+send-support-desktop = Troubleshooting for desktop →
+# Support link.
+send-support-encryption = Learn more about encryption →
+# Support link.
+send-support-export = Export your data →
+# Heading of the encryption key card on the account overview.
+send-security-title = Security & Privacy
+# Description in the encryption key card.
+send-security-description = Download a backup of your active encryption key, or reset your account if your key becomes locked or inaccessible.
+# Button that opens the encryption key settings.
+send-security-key-button = Encryption Key
+# Button that opens the key recovery form when files are locked.
+send-security-recover-button = Recover Access
+# Warning on the account overview when the encryption key is missing on this device.
+send-security-locked = Files access is locked. Restore or reset your encryption key to access file storage.
+# Link next to that warning to the support site.
+send-security-learn-more = Learn more
+# Card on the account overview for users who don’t have the desktop app yet.
+# "Send" is the product name; do not translate it.
+send-dashboard-desktop-description = To use Send in { -thunderbird-brand } Desktop, install it and sign in from the { -thunderbird-brand } menu.
+# Button that opens the desktop app download page.
+send-dashboard-desktop-button = Download
+# Alternative text of the desktop app screenshot.
+send-dashboard-desktop-image = { -thunderbird-brand } desktop app
+
+## Delete Send data (settings page).
+
+# Heading of the section and of the confirmation card.
+# "Send" is the product name; do not translate it.
+send-delete-data-title = Delete Send Data
+# Short description in the account overview section.
+# "Send" is the product name; do not translate it.
+send-delete-data-summary = Permanently delete all encrypted files in your { -thundermail-brand } Send storage.
+# Link that opens the confirmation card.
+# "Send" is the product name; do not translate it.
+send-delete-data-link = Delete Send data
+# Main warning on the confirmation card.
+# "Send" is the product name; do not translate it.
+send-delete-data-warning = This will permanently delete all encrypted files in your { -thundermail-brand } Send storage.
+# Reassurance on the confirmation card.
+send-delete-data-subscription = Your { -thundermail-brand } subscription will not be affected.
+# Advice on the confirmation card.
+send-delete-data-export = Be sure to export any files you want to keep before continuing.
+# Required checkbox (an asterisk follows it).
+send-delete-data-understand = I understand my encrypted files will be permanently deleted.
+# Label of the key field (an asterisk follows it).
+send-delete-data-key-label = Enter your Encryption Key to confirm
+# Placeholder of the key field.
+send-delete-data-key-placeholder = Your passphrase goes here
+# Tooltip and screen-reader label of the eye button; $state is "shown" while the key is visible.
+send-delete-data-key-visibility =
+    { $state ->
+        [shown] Hide Encryption Key
+       *[hidden] Show Encryption Key
+    }
+# Button that deletes the data.
+# "Send" is the product name; do not translate it.
+send-delete-data-button = Delete Send Data
+# Link that closes the confirmation card.
+send-delete-data-cancel = Cancel
+# Error when the typed key differs from the stored one.
+send-delete-data-mismatch = Encryption Key does not match. Please try again.
+# Error when the typed key cannot be read at all.
+send-delete-data-invalid = Invalid Encryption Key format
+# Heading after the data was deleted.
+# "Send" is the product name; do not translate it.
+send-delete-data-done-title = Your Send data has been deleted
+# Text after the data was deleted.
+# "Send" is the product name; do not translate it.
+send-delete-data-done-body = All encrypted files in your { -thundermail-brand } Send storage have been permanently deleted. You can start fresh now.
+# Reassurance after the data was deleted.
+send-delete-data-done-mail = Your { -thundermail-brand } data was not affected.
+# Button that reloads the account overview.
+send-delete-data-done-button = Return to dashboard
+
+## Admin page: delete a user’s data (staff only).
+
+# Heading.
+send-admin-title = Delete User Data
+# Shown while the user list loads.
+send-admin-loading = Loading users…
+# Shown when the user list could not be loaded.
+send-admin-load-failed = Failed to load users.
+# Success. { $email } is the user’s email address (shown in bold).
+send-admin-deleted = User data for { $email } was successfully deleted.
+# Button that returns to the list.
+send-admin-back = Back to user list
+# Second confirmation. { $email } is shown in bold.
+send-admin-final-warning = This will permanently delete all data for { $email }. This cannot be undone.
+# Question below the second confirmation.
+send-admin-are-you-sure = Are you sure?
+# Error when the deletion failed.
+send-admin-delete-failed = Delete failed. Please try again.
+# Final delete button; $state is "deleting" while the request runs.
+send-admin-delete-button =
+    { $state ->
+        [deleting] Deleting…
+       *[idle] Yes, delete everything
+    }
+# Button that steps back.
+send-admin-cancel = Cancel
+# First confirmation. { $email } is shown in bold.
+send-admin-first-warning = You are about to delete all data for { $email }.
+# Button that moves to the second confirmation.
+send-admin-continue = Continue
+# Instructions above the user list.
+send-admin-hint = Select a user to delete their data.
+# Shown when there are no users.
+send-admin-no-users = No users found.
+
+## Encryption keys: first backup, recovery, management, reset.
+
+# Heading of the first-time key backup overlay.
+send-keys-backup-title = Complete your encryption setup
+# First line of the overlay.
+send-keys-backup-e2e = { -send-brand } uses end-to-end encryption.
+# Explanation on the overlay.
+send-keys-backup-intro = To finish setting up, you’ll need to create a recovery key. This key lets you access your encrypted files if you sign in on a new device, reinstall { -thunderbird-brand }, or get logged out.
+# { $button } is the bold name of the button below (send-keys-backup-button).
+send-keys-backup-finalized = Your key is finalized when you click { $button }.
+# Button that downloads the key and finishes setup.
+send-keys-backup-button = Download and Continue
+# { $emphasis } is the bold rest of the sentence (send-keys-backup-never-stored); “It” is the key.
+send-keys-backup-save = Save a copy in a safe place. It’s { $emphasis }
+# Bold end of the sentence above.
+send-keys-backup-never-stored = never stored on our servers and cannot be recovered if lost.
+# Default label of the key field (an asterisk follows it).
+send-keys-field-label = Encryption Key
+# Tooltip of the eye button; $state is "shown" while the key is visible.
+send-keys-field-visibility =
+    { $state ->
+        [shown] Hide
+       *[hidden] Show
+    }
+# Tooltip of the button that makes a new key.
+send-keys-field-regenerate = Regenerate
+# Tooltip of the button that copies the key.
+send-keys-field-copy = Copy
+# Heading of the key recovery form.
+send-keys-restore-title = Recover Access with Your Encryption Key
+# Explanation on the key recovery form.
+send-keys-restore-description = Enter your encryption key to verify your identity to access encrypted files and be able to upload new files.
+# Label of the key field (an asterisk follows it).
+send-keys-restore-label = Enter Encryption Key code
+# Placeholder showing the key format: six words joined by dashes.
+send-keys-restore-placeholder = text - text - text - text - text - text
+# Button that recovers access with the typed key.
+send-keys-restore-continue = Continue
+# Button that leaves the recovery form.
+send-keys-restore-cancel = Cancel
+# Button that starts over with a new key when the old one is lost.
+send-keys-restore-reset = Reset Access
+# Error when the typed key cannot be read at all.
+send-keys-restore-invalid = Invalid passphrase format
+# Error when the typed key does not have six words. { $count } is how many words were typed.
+send-keys-error-word-count = Expected 6 words, got { $count }
+# Heading of the key management section (settings page and account overview).
+send-keys-manage-title = Manage Encryption Key
+# Explanation in the key management section.
+send-keys-manage-description = This key restores your profile when you sign in on a new device. Your files are always encrypted locally, and the key is never stored on our servers. Save or download it to a secure place for future use.
+# Tooltip and screen-reader label of the eye button; $state is "shown" while the key is visible.
+send-keys-manage-visibility =
+    { $state ->
+        [shown] Hide key
+       *[hidden] Show key
+    }
+# Tooltip of the button that copies the key.
+send-keys-manage-copy = Copy to clipboard
+# Tooltip of the button that downloads the key.
+send-keys-manage-download = Download key
+# Heading of the key reset section and of the reset dialog.
+send-keys-reset-title = Reset Encryption Key
+# Warning in the key reset section.
+send-keys-reset-description = Resetting your encryption key permanently removes all files and clears your encrypted storage. This action cannot be undone.
+# Button that opens the reset dialog.
+send-keys-reset-button = Reset encryption key
+# Reset dialog: about the new key shown below.
+send-keys-reset-new-key = This is your new encryption key. Save a copy in a safe place: it’s never stored on our servers and cannot be recovered if lost.
+# Reset dialog. { $button } is the bold name of the confirm button (send-keys-reset-confirm).
+send-keys-reset-stays-active = Your current key stays active until you click { $button }. After that, files encrypted with your previous key will no longer be accessible.
+# Reset dialog: label of the new key field.
+send-keys-reset-new-key-label = New Encryption Key
+# Reset dialog: required checkbox.
+send-keys-reset-understand = I understand I’ll lose access to my old files.
+# Reset dialog: closes it and keeps the current key.
+send-keys-reset-cancel = Cancel
+# Reset dialog: downloads the new key and replaces the old one.
+send-keys-reset-confirm = Download key and reset
+# Heading when the keys on this device no longer match the account.
+send-keys-changed-title = Warning
+# Explanation below that heading.
+send-keys-changed-body = Your keys are incorrect. This may happen if you reset your passphrase on a different device. Click below to clear the outdated keys on this device; you’ll then be asked for your new passphrase to restore access.
+# Button that clears the old keys and opens the recovery form.
+send-keys-changed-button = Enter new passphrase
+
+## Confirmations: delete a file or folder, report content.
+
+# Delete dialog. $type is "folder" or "file"; { $name } is its name (shown in bold).
+send-confirm-delete-question =
+    { $type ->
+        [folder] Are you sure you want to delete the folder “{ $name }”?
+       *[file] Are you sure you want to delete the file “{ $name }”?
+    }
+# Delete dialog, folders only.
+send-confirm-delete-contents = This will also delete all files and folders contained within it.
+# Delete dialog.
+send-confirm-delete-irreversible = This action cannot be undone.
+# Delete dialog button; $state is "deleting" while the request runs.
+send-confirm-delete-button =
+    { $state ->
+        [deleting] Deleting…
+       *[idle] Yes, Delete
+    }
+# Delete dialog button that closes it.
+send-confirm-delete-cancel = Cancel
+# Shown after the user reported a shared file.
+send-report-thanks = Thank you for your report!
+# Question below a shared file’s details; the link follows.
+send-report-question = Is this content harmful?
+# Link that starts a report.
+send-report-link = Report it
+# { $link } is a link labelled with send-report-confirm-link.
+send-report-confirm = Please confirm your report { $link }
+# Link text that sends the report.
+send-report-confirm-link = here
+
+## Sign-in forms and authentication pages (#1088 batch 4).
+
+# Label of the email field on the sign-in and registration forms.
+send-login-email-label = Email
+# Label of the password field on the sign-in and registration forms.
+send-login-password-label = Password
+# Button that submits the sign-in form (a verb).
+send-login-button = Login
+# Error below the email field.
+send-login-error-email = Please enter a valid email address
+# Error below the password field; states the password rules.
+send-login-error-password = Password must be at least 12 characters long and contain at least one number and one special character
+# Label of the second password field on the registration form.
+send-register-confirm-label = Confirm Password
+# Button that submits the registration form (a verb).
+send-register-button = Register
+# Error when the two passwords on the registration form differ.
+send-register-error-mismatch = Passwords do not match
+# Below the sign-in form. { $button } is a button labelled with send-login-register-link.
+send-login-or-register = Or { $button }
+# Button below the sign-in form that switches to the registration form (a verb).
+send-login-register-link = register
+# Shown while the page sends the user to the sign-in page. "TB Pro" is a product name; do not translate it.
+send-login-redirecting = Redirecting to TB Pro login…
+# Button that starts signing in.
+send-auth-sign-in = Sign In
+# Title when signing in failed.
+send-auth-error-title = Authentication Error
+# Shown below that title before the sign-in page opens again.
+send-auth-redirecting-login = Redirecting to login page…
+# Title when signing in worked.
+send-auth-success-title = Authentication Successful
+# Shown below that title before the account overview opens.
+send-auth-redirecting-dashboard = Redirecting to your dashboard…
+# Error when signing in failed for an unknown reason.
+send-auth-failed = Authentication failed
+# Error when the server did not accept the sign-in.
+send-auth-error-backend = Backend authentication failed
+# Error when the page that finishes signing in from the add-on was opened without a sign-in in progress.
+send-auth-error-no-addon-token = No pending addon token found in storage
+# Error when the add-on did not hand over the sign-in in time.
+send-auth-error-addon-token-timeout = Timed out waiting for pending addon token
+# Loading text while signing in finishes; three animated dots follow it.
+send-auth-completing = Completing authentication
+
+## Page not found, error dialog, footer links.
+
+# Shown for an address that does not exist (below the number 404).
+send-not-found = Page not found
+# Link to the support site below error messages and the sign-in buttons.
+send-feedback-support = Need help? Visit Support
+# Dialog shown when the app hit an unexpected error. { $message } is the error text.
+send-error-boundary = An error occurred: { $message }
+# Footer link to the privacy policy.
+send-footer-privacy-policy = Privacy Policy
+# Footer link to the legal notices and terms.
+send-footer-legal = Legal
+
+## Version notices: testing build, update available, update required.
+
+# Banner on test servers.
+send-gate-testing = You are using a testing version of { -send-brand }. It may be unstable.
+# Screen-reader label of the button that hides a banner.
+send-gate-dismiss = Dismiss
+# Title of the banner that offers a newer version.
+send-gate-update-title = Update available
+# Banner text inside Thunderbird when a newer version exists.
+# "Send" is the product name; do not translate it.
+send-gate-update-thunderbird = A new version of Send is available. Update { -thunderbird-brand } and its add-ons to get it.
+# Banner text in a browser when a newer version exists.
+# "Send" is the product name; do not translate it.
+send-gate-update-reload = A new version of Send is available. Reload the page to get it.
+# Read out by screen readers when the banner appears. { $message } is the banner text.
+send-gate-update-announcement = { send-gate-update-title }. { $message }
+# Title of the screen that replaces the app inside Thunderbird when it is too old.
+# "Send" is the product name; do not translate it.
+send-gate-block-title-thunderbird = Update { -thunderbird-brand } to continue using Send
+# Title of the same screen in a browser.
+# "Send" is the product name; do not translate it.
+send-gate-block-title-reload = Reload to continue using Send
+# Text of that screen inside Thunderbird.
+# "Send" is the product name; do not translate it.
+send-gate-block-message-addon = This version of the Send add-on is no longer supported.
+# Text of that screen in a browser.
+# "Send" is the product name; do not translate it.
+send-gate-block-message-web = This version of Send is out of date. Reload the page to get the latest version; if that does not help, clear your browser cache.
+# Button that shows the update steps below.
+send-gate-how-to-update = How to update
+# Update step 1. "Help > About" is a menu path; use the names in the localized application.
+send-gate-step-about = Open Help > About { -thunderbird-brand } and install any available update.
+# Update step 2. "Add-ons and Themes" and "Check for Updates" are names in the localized application.
+send-gate-step-addons = Open Add-ons and Themes, click the gear icon and choose Check for Updates.
+# Update step 3.
+send-gate-step-restart = Restart { -thunderbird-brand }.
+# Version line on the browser screen. { $version } is the running version; $state is
+# "required" when the server names a minimum version ({ $minVersion }).
+send-gate-versions =
+    { $state ->
+        [required] You are using version { $version }; version { $minVersion } or newer is required.
+       *[current] You are using version { $version }.
+    }
+# Button that reloads the page.
+send-gate-reload = Reload
+
+## Startup check panel (shown before the main app loads).
+
+# Screen-reader label of the spinner while the app starts.
+send-boot-starting = Starting { -send-brand }
+# Heading of the checklist when a startup check blocks the app.
+send-boot-failed-heading = Startup check failed
+# Button that starts the app although a check failed.
+send-boot-continue = Continue anyway
+# Checklist step.
+send-boot-step-storage = Browser storage is available
+# Checklist step.
+send-boot-step-first-party-cookie = This site can set cookies
+# Checklist step.
+# "Send" is the product name; do not translate it.
+send-boot-step-backend = Send server is reachable
+# Checklist step.
+# "Send" is the product name; do not translate it.
+send-boot-step-cross-site-cookie = Send server cookies are accepted
+# Checklist step: the main app finished loading.
+send-boot-step-app = Application loaded
+# Detail below the storage step when it passed. localStorage and sessionStorage are technical names; do not translate them.
+send-boot-detail-storage-ok = localStorage and sessionStorage are readable and writable
+# Detail below the storage step when a test value could not be read back.
+send-boot-detail-storage-mismatch = a stored value did not read back
+# Detail below the cookie step when it passed.
+send-boot-detail-cookie-stored = A first-party cookie was stored
+# Detail below the cookie step when the browser discarded the cookie.
+send-boot-detail-cookie-dropped = The browser silently dropped a first-party cookie
+# Detail below the server step. { $origin } is the server address.
+send-boot-detail-backend-reached = Reached { $origin }
+# Detail below the server step. { $origin } is the server address, { $status } an HTTP status code such as 503.
+send-boot-detail-backend-status = { $origin } answered HTTP { $status }
+# Detail below the server-cookie step when it passed.
+# "Send" is the product name; do not translate it.
+send-boot-detail-cross-site-ok = A cookie set by the Send server came back on the next request
+# Detail below the server-cookie step when the browser blocks the cookie.
+# "Send" is the product name; do not translate it.
+send-boot-detail-cross-site-blocked = The Send server set a cookie, but the browser did not send it back
+# Detail below the server-cookie step when the server did not answer.
+# "Send" is the product name; do not translate it.
+send-boot-detail-cross-site-unknown = Could not tell: the Send server did not answer the probe
+
+## Shared controls, page titles and leftover errors.
+
+# Screen-reader label of the button that closes a dialog.
+send-modal-close = Close
+# Screen-reader name of the logo in the header.
+# "Send" is the product name; do not translate it.
+send-logo-label = Send
+# Text alternative of the logo above the sign-in form and on the stand-alone settings page.
+send-banner-image = { -thunderbird-brand } send icon
+# Browser tab title of the web app.
+# "Send" is the product name; do not translate it.
+send-page-title = Send – { -thunderbird-brand }
+# Window title of the stand-alone settings page.
+send-management-page-title = { -send-brand } Settings
+# Share link page when the link has no files left.
+send-download-link-inactive = This link is no longer active. Please reach out to the sender for a new download link.
+# Error when the account has no storage left.
+send-upload-error-storage-exceeded = You have exceeded your storage limit. Please remove files to continue uploading. Try re opening this page after freeing up space.
+# Alert when the picked file matches a file reported as harmful.
+send-upload-error-suspicious-alert = Warning: This file has been reported as suspicious. You cannot upload it. If you believe this is an error, please contact support.
+# Short upload error for the same case.
+send-upload-error-suspicious = Suspicious file detected
+# Download error when the file was reported as harmful.
+send-download-error-suspicious = File has been reported as suspicious
+# Error when a share link is requested for a folder holding reported files.
+send-share-error-reported = Cannot create access link for this container because it contains files that have been reported for abuse.
+# Upload error when the file list is empty.
+send-upload-error-no-files = No files to upload. Please attach your files again.
+# Upload progress text while the file’s checksum is computed.
+send-upload-hashing = Hashing file
+# Same, with progress. { $percent } is a number from 0 to 100.
+send-upload-hashing-percent = Hashing file ({ $percent }%)
+# Upload progress title while the file is encrypted.
+send-upload-progress-encrypting = Encrypting file
+# Upload progress title while the encrypted file is sent to the server.
+send-upload-progress-uploading = Uploading file
+# Upload error after all retries. { $fileName } is the file, { $count } the number of attempts.
+send-upload-error-retries =
+    { $count ->
+        [one] Upload failed for { $fileName } after { $count } attempt
+       *[other] Upload failed for { $fileName } after { $count } attempts
+    }
+# Same, for one part of a large file. { $part } is the part number.
+send-upload-error-retries-part =
+    { $count ->
+        [one] Upload failed for { $fileName } after { $count } attempt (part { $part })
+       *[other] Upload failed for { $fileName } after { $count } attempts (part { $part })
+    }
+
+## Encryption key restore and reset errors, printable key backup.
+
+# Error when the entered key does not unlock the backup.
+send-keys-restore-incorrect = Passphrase is incorrect
+# Error when the key backup could not be downloaded.
+send-keys-restore-not-retrieved = Could not retrieve backup from the server.
+# Shown when the key was restored.
+send-keys-restore-complete = ✅ Restore complete
+# Error when the key could not be restored.
+send-keys-restore-failed = ⛔️ Could not restore keys. Please make sure your backup phrase is correct.
+# Error when resetting the key failed. { $error } is the technical reason.
+send-keys-reset-error-failed = Could not reset your encryption key: { $error }
+# Error when the new key could not be saved on this device. { $error } is the technical reason.
+send-keys-reset-error-not-saved = Your encryption key was reset, but it could not be saved on this device ({ $error }). Write down the recovery phrase shown and use it to restore access.
+# Error when the key backup could not be saved. { $error } is the technical reason.
+send-keys-backup-error-not-saved = Could not finish saving your recovery key ({ $error }). Keep the phrase shown and try again.
+# Title of the printable key backup page.
+# "Send" is the product name; do not translate it.
+send-key-pdf-title = Send Secure Key Backup
+# Warning on the printable key backup.
+send-key-pdf-warning = Your encryption key gives you access to your encrypted files.
+# Same warning in the plain-text backup file, with a warning sign.
+send-key-pdf-warning-text = ⚠ IMPORTANT: { send-key-pdf-warning }
+# List item on the printable key backup.
+send-key-pdf-lose = If you lose your key, you will no longer be able to view or upload files in { -send-brand }.
+# List item on the printable key backup.
+send-key-pdf-never-stored = Your key is never stored on our servers and cannot be recovered.
+# List item on the printable key backup.
+send-key-pdf-new-device = When you sign in on a new device or your session ends, you’ll need your key to restore access.
+# Instruction on the printable key backup.
+send-key-pdf-instruction = Fill out and save this form, then store it in a safe place you’ll remember.
+# Heading of the form on the printable key backup.
+# "Send" is the product name; do not translate it.
+send-key-pdf-form-title = Send Encryption Key
+# Field label (shown in capitals). "THUNDERMAIL" is the brand name; keep it.
+send-key-pdf-account-label = THUNDERMAIL ACCOUNT
+# Field label (shown in capitals). "SEND" is the product name; keep it.
+send-key-pdf-key-label = SEND ENCRYPTION KEY
+# Label before the creation date.
+send-key-pdf-generated = Generated
+# Link to the support article.
+send-key-pdf-learn-more = Learn more about encryption keys
+# Same link in the plain-text backup file. { $url } is the address.
+send-key-pdf-learn-more-text = Learn more: { $url }
