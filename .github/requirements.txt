@@ -1,1 +1,1 @@
-moz-fluent-linter==0.4.*
+moz-fluent-linter==0.5.*
