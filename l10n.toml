@@ -11,6 +11,9 @@ locales = [
 ]
 
 [[paths]]
+    reference = "en-US/brands.ftl"
+    l10n = "{locale}/brands.ftl"
+[[paths]]
     reference = "en-US/send.ftl"
     l10n = "{locale}/send.ftl"
 [[paths]]
